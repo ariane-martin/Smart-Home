@@ -83,7 +83,9 @@ namespace app
             esp_rmaker_time_set_timezone(CONFIG_ESP_RMAKER_DEF_TIMEZONE);
             esp_rmaker_config_t rainmaker_cfg = {
                 .enable_time_sync = true,
+                .local_only = false,
             };
+            
             m_rmaker_node = esp_rmaker_node_init(&rainmaker_cfg, m_init_params.node_name.c_str(), m_init_params.node_type.c_str());
 
             m_device = esp_rmaker_device_create(m_init_params.device_name.c_str(), m_init_params.device_type.c_str(), (void *)this);
