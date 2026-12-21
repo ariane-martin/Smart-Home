@@ -13,7 +13,7 @@ else()
 endif()
 
 set(EXTRA_COMPONENT_DIRS 
-	${CMAKE_CURRENT_LIST_DIR}/../common/ch9_common
+	${CMAKE_CURRENT_LIST_DIR}/../common/common
 	${CMAKE_CURRENT_LIST_DIR}/../../components/esp-idf-lib/components 
 	${CMAKE_CURRENT_LIST_DIR}/../../components
 	${RMAKER_PATH}/components/esp-insights/components 
@@ -24,3 +24,4 @@ set(EXTRA_COMPONENT_DIRS
 set(PROJECT_VER "1.0")
 include($ENV{IDF_PATH}/tools/cmake/project.cmake)
 project(sensor)
+

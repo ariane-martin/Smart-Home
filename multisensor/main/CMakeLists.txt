@@ -2,7 +2,7 @@ idf_component_register(
     SRCS "multisensor.cpp"
     INCLUDE_DIRS "."
     REQUIRES
-        ch9_common
+        common
         dht
         esp_driver_gpio
         esp_driver_i2c
